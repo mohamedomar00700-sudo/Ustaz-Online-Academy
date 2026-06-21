@@ -1,0 +1,6 @@
+{
+  "name": "أستاذ أونلاين",
+  "description": "أكاديمية أستاذ أونلاين - منصة تعليمية متكاملة تقدم شروحات مخصصة واختبارات تفاعلية لجميع المواد والمراحل الدراسية والصفوف.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
